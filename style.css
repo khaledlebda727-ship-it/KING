@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KING HARDWARE - تعليم الكمبيوتر</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Tahoma, sans-serif;
+      background-color: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #111;
+      text-align: center;
+      padding: 40px 20px;
+      border-bottom: 2px solid #e60000;
+    }
+
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 36px;
+      color: #e60000;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 18px;
+      color: #fff;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .accordion {
+      background-color: #111;
+      color: #fff;
+      cursor: pointer;
+      padding: 15px 20px;
+      width: 100%;
+      text-align: right;
+      border: none;
+      outline: none;
+      transition: background-color 0.3s ease;
+      font-size: 18px;
+      margin-bottom: 5px;
+      border-left: 4px solid #e60000;
+      position: relative;
+    }
+
+    .accordion::after {
+      content: '+';
+      color: #e60000;
+      font-weight: bold;
+      position: absolute;
+      left: 20px;
+      font-size: 20px;
+    }
+
+    .accordion.active::after {
+      content: '-';
+    }
+
+    .accordion:hover {
+      background-color: #222;
+    }
+
+    .panel {
+      padding: 0 20px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      background-color: #111;
+      border-left: 4px solid #e60000;
+      margin-bottom: 10px;
+    }
+
+    .panel img {
+      max-width: 100%;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+
+    a {
+      color: #e60000;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #111;
+      color: #e60000;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 2px solid #e60000;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>KING HARDWARE</h1>
+  <p>تعليم تركيب الكمبيوتر خطوة خطوة للمبتدئين</p>
+</header>
+
+<main>
+
+<!-- CPU -->
+<button class="accordion">المعالج (CPU)</button>
+<div class="panel">
+  <p>المعالج هو عقل الكمبيوتر. يقوم بتنفيذ الأوامر ومعالجة البيانات بسرعة. اختيار معالج مناسب مهم للأداء.</p>
+  <img src="images/cpu.jpg" alt="CPU">
+  <p>روابط الشركات: <a href="https://www.intel.com" target="_blank">Intel</a>, <a href="https://www.amd.com" target="_blank">AMD</a></p>
+  <p>فيديو تركيب المعالج: <a href="https://www.youtube.com/watch?v=RYYoCXh2gtw" target="_blank">شرح تركيب المعالج</a></p>
+</div>
+
+<!-- Motherboard -->
+<button class="accordion">اللوحة الأم (Motherboard)</button>
+<div class="panel">
+  <p>اللوحة الأم هي المكان الذي تركب فيه كل قطع الكمبيوتر. تشمل منافذ المعالج، الرامات، كرت الشاشة، ومكونات أخرى.</p>
+  <img src="images/motherboard.jpg" alt="Motherboard">
+  <p>روابط الشركات: <a href="https://www.asus.com" target="_blank">ASUS</a>, <a href="https://www.msi.com" target="_blank">MSI</a>, <a href="https://www.gigabyte.com" target="_blank">Gigabyte</a></p>
+  <p>فيديو تركيب اللوحة الأم: <a href="https://www.youtube.com/watch?v=VIF43-0mDk4" target="_blank">شرح اللوحة الأم</a></p>
+</div>
+
+<!-- RAM -->
+<button class="accordion">الرامات (RAM)</button>
+<div class="panel">
+  <p>الرام هي الذاكرة المؤقتة للكمبيوتر. تساعد المعالج على الوصول للبيانات بسرعة. حجم وسرعة الرامات تؤثر على الأداء.</p>
+  <img src="images/ram.jpg" alt="RAM">
+  <p>روابط الشركات: <a href="https://www.corsair.com" target="_blank">Corsair</a>, <a href="https://www.kingston.com" target="_blank">Kingston</a></p>
+  <p>فيديو تركيب الرامات: <a href="https://www.youtube.com/watch?v=BL4DCEp7blY" target="_blank">شرح تركيب الرامات</a></p>
+</div>
+
+<!-- GPU -->
+<button class="accordion">كرت الشاشة (GPU)</button>
+<div class="panel">
+  <p>كرت الشاشة مسؤول عن معالجة الرسوميات وتشغيل الألعاب والفيديوهات بجودة عالية.</p>
+  <img src="images/gpu.jpg" alt="GPU">
+  <p>روابط الشركات: <a href="https://www.nvidia.com" target="_blank">NVIDIA</a>, <a href="https://www.amd.com/en/graphics" target="_blank">AMD Radeon</a></p>
+  <p>فيديو تركيب كرت الشاشة: <a href="https://www.youtube.com/watch?v=BL4DCEp7blY" target="_blank">شرح تركيب GPU</a></p>
+</div>
+
+<!-- Power Supply -->
+<button class="accordion">الباور سبلاي (Power Supply)</button>
+<div class="panel">
+  <p>مزود الطاقة يمد كل قطع الكمبيوتر بالكهرباء. اختيار باور سبلاي بجودة عالية مهم لحماية الكمبيوتر.</p>
+  <img src="images/psu.jpg" alt="Power Supply">
+  <p>روابط الشركات: <a href="https://www.corsair.com" target="_blank">Corsair</a>, <a href="https://www.coolermaster.com" target="_blank">Cooler Master</a></p>
+</div>
+
+<!-- Case -->
+<button class="accordion">الكيسة (Case)</button>
+<div class="panel">
+  <p>الصندوق الذي يحتوي على كل قطع الكمبيوتر ويحميها من الغبار والصدمات ويتيح التهوية الجيدة.</p>
+  <img src="images/case.jpg" alt="Case">
+  <p>روابط الشركات: <a href="https://www.nzxt.com" target="_blank">NZXT</a>, <a href="https://www.thermaltake.com" target="_blank">Thermaltake</a></p>
+</div>
+
+<!-- HDD/SSD -->
+<button class="accordion">الهارد (HDD / SSD)</button>
+<div class="panel">
+  <p>وحدة التخزين الأساسية، تحفظ عليها كل الملفات والبرامج. SSD أسرع من HDD بشكل كبير.</p>
+  <img src="imag
